@@ -45,7 +45,8 @@ fine-grained control and transparent configuration** rather than graphical front
 - **Profile** and **bit depth** support
 - Flexible **bitrate** / **quality** configuration
 - **Speed change** support
-- **Batch mode** for converting all media files in entire folder structure
+- **Batch converting** all media files in entire folder structure
+- **Batch changing container** for all media files in entire folder structure
 
 ### Media Inspector 
 - **Single mode** with detailed info about Media file
@@ -100,8 +101,8 @@ fine-grained control and transparent configuration** rather than graphical front
 <p align="center">
 <img src="docs/images/converter_main-94.png" width="400" alt="APYTDLP Video Converter menu">
 <img src="docs/images/converter-matrix-92.png" width="400" alt="APYTDLP Video Converter Encoder Compatibility Matrix">
-<img src="docs/images/media_toolkit-95.png" width="400" alt="APYTDLP Video Converter Media Toolkit">
-<img src="docs/images/batch_media_inspector-95.png" width="400" alt="APYTDLP Video Converter Media Inspector">
+<img src="docs/images/media_toolkit-96.png" width="400" alt="APYTDLP Video Converter Media Toolkit">
+<img src="docs/images/batch_media_inspector-96.png" width="400" alt="APYTDLP Video Converter Media Inspector">
 </p>
 
 ---
@@ -178,11 +179,11 @@ It's an independent project and is not affiliated with or endorsed by the yt-dlp
 
 ☝️To ensure the file has not been tampered with, verify its size and SHA-256 checksum.<br>
 **Version:**<br>
-9.5<br>
+9.6<br>
 **Size:**<br>
-1 190 056 bytes<br>
+1 218 321 bytes<br>
 **SHA-256**:<br>
-1013354524144833cec6e4668c5b323fcdfca768d87de388b1268ea1d20651ce<br>
+c6fb6197dcb91ec751dcd91d3d0c60b7a0cc47f97580c2be04af42be10ff5e36<br>
 
 To verify SHA-256, please run:<br>
 **Command Prompt**:<br>
