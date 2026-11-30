@@ -82,7 +82,7 @@ fine-grained control and transparent configuration** rather than graphical front
 ### MAIN MENU and Configuration Screens
 <p align="center">
 <img src="docs/images/titlepage-92.png" width="400" alt="APYTDLP Title page">
-<img src="docs/images/main_menu-90.png" width="400" alt="APYTDLP Main menu">
+<img src="docs/images/main_menu-96.png" width="400" alt="APYTDLP Main menu">
 <img src="docs/images/yt-dlp_configuration-90.png" width="400" alt="APYTDLP YT-DLP Configuration">
 <img src="docs/images/script_configuration-90.png" width="400" alt="APYTDLP Script Configuration">
 </p>
