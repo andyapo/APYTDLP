@@ -22,7 +22,8 @@ APYTDLP is a keyboard-driven Batch **media toolkit** and **frontend** for `yt-dl
 This is my hobby project designed for users who prefer **keyboard workflows,
 fine-grained control and transparent configuration** rather than graphical frontends.
 
-✅ The project is actively being developed and maintained. Most likely, right now I'm already working on the next version 😉
+✅ The project is actively being developed and maintained.<br> 
+<sub>Most likely, right now I'm already working on the next version...<sub>
 
 ---
 
@@ -79,9 +80,9 @@ fine-grained control and transparent configuration** rather than graphical front
 
 ## Screenshots
 
-### MAIN MENU and Configuration Screens
+### Title Page | Downloader Main Menu | Configuration Screens
 <p align="center">
-<img src="docs/images/titlepage-92.png" width="400" alt="APYTDLP Title page">
+<img src="docs/images/titlepage-97.png" width="400" alt="APYTDLP Title page">
 <img src="docs/images/main_menu-96.png" width="400" alt="APYTDLP Main menu">
 <img src="docs/images/yt-dlp_configuration-90.png" width="400" alt="APYTDLP YT-DLP Configuration">
 <img src="docs/images/script_configuration-90.png" width="400" alt="APYTDLP Script Configuration">
@@ -89,7 +90,7 @@ fine-grained control and transparent configuration** rather than graphical front
 
 ---
 
-### Download and YouTube search
+### Download | YouTube search
 <p align="center">
 <img src="docs/images/download_result-90.png" width="400" alt="APYTDLP Download result">
 <img src="docs/images/youtube_search-90.png" width="400" alt="APYTDLP Youtube search">
@@ -179,11 +180,11 @@ It's an independent project and is not affiliated with or endorsed by the yt-dlp
 
 ☝️To ensure the file has not been tampered with, verify its size and SHA-256 checksum.<br>
 **Version:**<br>
-9.6<br>
+9.7<br>
 **Size:**<br>
-1 218 321 bytes<br>
+1 223 895 bytes<br>
 **SHA-256**:<br>
-c6fb6197dcb91ec751dcd91d3d0c60b7a0cc47f97580c2be04af42be10ff5e36<br>
+238b821d772e09d3f94281899874314972564a3115a2c56a2384157b4b02a190<br>
 
 To verify SHA-256, please run:<br>
 **Command Prompt**:<br>
