@@ -83,7 +83,7 @@ fine-grained control and transparent configuration** rather than graphical front
 ### Title Page | Downloader Main Menu | Configuration Screens
 <p align="center">
 <img src="docs/images/titlepage-97.png" width="400" alt="APYTDLP Title page">
-<img src="docs/images/main_menu-96.png" width="400" alt="APYTDLP Main menu">
+<img src="docs/images/main_menu-97.png" width="400" alt="APYTDLP Main menu">
 <img src="docs/images/yt-dlp_configuration-90.png" width="400" alt="APYTDLP YT-DLP Configuration">
 <img src="docs/images/script_configuration-90.png" width="400" alt="APYTDLP Script Configuration">
 </p>
@@ -100,7 +100,7 @@ fine-grained control and transparent configuration** rather than graphical front
 
 ### Video Converter | Encoder Capability Matrix | Media Toolkit | Batch Media Inspector
 <p align="center">
-<img src="docs/images/converter_main-94.png" width="400" alt="APYTDLP Video Converter menu">
+<img src="docs/images/converter_main-97.png" width="400" alt="APYTDLP Video Converter menu">
 <img src="docs/images/converter-matrix-92.png" width="400" alt="APYTDLP Video Converter Encoder Compatibility Matrix">
 <img src="docs/images/media_toolkit-96.png" width="400" alt="APYTDLP Video Converter Media Toolkit">
 <img src="docs/images/batch_media_inspector-96.png" width="400" alt="APYTDLP Video Converter Media Inspector">
