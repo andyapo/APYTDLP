@@ -26,6 +26,9 @@ fine-grained control and transparent configuration** rather than graphical front
 <sub>Most likely, right now I'm already working on the next version...<sub>
 
 ---
+## Contents
+<sub>[Features](#features) · [Screenshots](#screenshots) · [Requirements](#requirements) · [Installation](#installation) · [Notes](#notes) · [Security Notice](#security-notice) · [Integrity Check](#integrity-check) · [License](#license)</sub>
+---
 
 ## Features
 
