@@ -183,11 +183,11 @@ It's an independent project and is not affiliated with or endorsed by the yt-dlp
 
 ☝️To ensure the file has not been tampered with, verify its size and SHA-256 checksum.<br>
 **Version:**<br>
-9.7<br>
+9.7.1<br>
 **Size:**<br>
-1 223 895 bytes<br>
+1 222 429 bytes<br>
 **SHA-256**:<br>
-238b821d772e09d3f94281899874314972564a3115a2c56a2384157b4b02a190<br>
+2f9b53ffdc70bac5c8e12838ba4be6a6f8226a02dd5e9e3bc088cacfe12febed<br>
 
 To verify SHA-256, please run:<br>
 **Command Prompt**:<br>
